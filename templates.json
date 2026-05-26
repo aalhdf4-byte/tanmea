@@ -1,0 +1,21 @@
+{
+  "templates": [
+    {
+      "id": "tanmea-rboua-alain",
+      "name": "جمعية التنمية الأهلية بربوع العين",
+      "subtitle": "Social Development Association in Ruboa Alain",
+      "mark": "تنمية",
+      "mode": "image",
+      "logo": "assets/salati-logo.png?v=20260525",
+      "background": "assets/salati-eid-template.png?v=20260525",
+      "colors": {
+        "green": "#3F6F2F",
+        "gold": "#C8A45D",
+        "cream": "#FBF8EF"
+      },
+      "photo": { "shape": "circle", "x": 846, "y": 614, "r": 215, "w": 430, "h": 430 },
+      "nameBadge": { "x": 825, "y": 860, "h": 78, "minW": 410, "maxW": 500, "padX": 60, "fontSize": 52, "clearW": 500, "clearH": 78, "textOnly": true },
+      "description": "قالب رسمي مستوحى من شعار الجمعية وألوان الكحلي والأخضر الزيتوني والذهبي."
+    }
+  ]
+}
